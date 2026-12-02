@@ -1,0 +1,6 @@
+SPEC.md
+package-lock.json
+**/dist/
+node_modules/
+output/
+.playwright-cli/

@@ -1,0 +1,12 @@
+{
+  "name": "@contextpilot/forge",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.ts",
+  "license": "MIT",
+  "dependencies": {
+    "@forge/api": "^8.5.1",
+    "@forge/resolver": "^1.7.0",
+    "zod": "^4.6.7"
+  }
+}
